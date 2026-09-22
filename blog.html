@@ -3,30 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LEGIONICAI.COM | INSIGHTS</title>
+    <title>LegionicAI — About</title>
     <style>
         body {
-            margin: 0; padding: 40px; background-color: #050505; color: #f0f0f0;
+            margin: 0; padding: 40px 20px; background-color: #0a0a0a; color: #f0f0f0;
             font-family: -apple-system, sans-serif; line-height: 1.6;
+            display: flex; justify-content: center;
         }
-        h1 { color: #00ffcc; letter-spacing: -0.05em; font-size: 2.5rem; }
+        .wrap { max-width: 700px; width: 100%; }
+        h1 { color: #ff6b35; letter-spacing: -0.03em; font-size: 2rem; }
         .article {
-            max-width: 800px; margin: 40px 0; padding: 30px;
-            background: rgba(20,20,20,0.6); border: 1px solid rgba(255,255,255,0.05);
+            margin: 30px 0; padding: 26px 30px;
+            background: rgba(24,24,24,0.6); border: 1px solid rgba(255,255,255,0.08);
             border-radius: 12px; backdrop-filter: blur(10px);
         }
-        h2 { font-size: 1.5rem; margin-top: 0; color: #fff; }
-        .meta { font-size: 0.8rem; color: #888; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 20px; }
+        h2 { font-size: 1.3rem; margin-top: 0; color: #fff; }
+        p { color: #ccc; }
+        a { color: #ff6b35; }
     </style>
 </head>
 <body>
-    <h1>LEGIONICAI.COM // INTELLIGENCE CORTEX</h1>
-    
-    <div class="article">
-        <h2>The Physical Manifestation of Premium, enigmatic, hyper-modern Architecture</h2>
-        <div class="meta">SYSTEM GENERATED // AUTOPOIESIS PHASE 4</div>
-        <p>The biological bottleneck has been eradicated. The execution of Sovereign architecture requires zero rented API calls. We own the metal. We own the physics.</p>
-        <p>This is a mathematically verified truth standard injected by the Fecundity Loom.</p>
+    <div class="wrap">
+        <h1>About LegionicAI</h1>
+        <div class="article">
+            <h2>What this is</h2>
+            <p>
+                LegionicAI runs a small "council" of independently role-prompted AI reviewers
+                against a single task you submit — one for feasibility, one for risk, one for
+                resourcing — and returns all three perspectives together. It's a lightweight
+                multi-agent orchestration demo, not a distributed compute platform: there's no
+                GPU cluster behind it, just three parallel calls to the same language model
+                backend with different framing.
+            </p>
+        </div>
+        <div class="article">
+            <h2>Try it</h2>
+            <p>
+                This static page is a mirror; the working form (calling the real
+                <code>/api/legion/council</code> endpoint) is served live at
+                <a href="https://legionicai.com/">legionicai.com</a> itself.
+            </p>
+        </div>
     </div>
 </body>
 </html>
